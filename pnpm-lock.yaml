@@ -7,7 +7,6 @@ settings:
 overrides:
   cross-spawn@<6.0.6: ">=6.0.6"
   cross-spawn@>=7.0.0 <7.0.5: ">=7.0.5"
-  esbuild@<0.25.0: ">=0.25.0"
   glob@>=10.2.0 <10.5.0: ">=10.5.0"
   ip@<1.1.9: ">=1.1.9"
   ip@>=2.0.0 <2.0.1: ">=2.0.1"
@@ -19,7 +18,6 @@ overrides:
   tar-fs@>=2.0.0 <2.1.4: ">=2.1.4"
   tmp@<0.2.4: ">=0.2.4"
   validator@<13.15.20: ">=13.15.20"
-  vite@>=5.2.6 <=5.4.20: ">=5.4.21"
 
 importers:
   .:
@@ -93,7 +91,7 @@ importers:
         version: 8.0.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(typescript@5.3.3)
       "@storybook/react-vite":
         specifier: ^8.0.5
-        version: 8.0.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(rollup@4.52.3)(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))
+        version: 8.0.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(rollup@4.52.3)(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))
       "@testing-library/jest-dom":
         specifier: ^5.17.0
         version: 5.17.0
@@ -126,10 +124,10 @@ importers:
         version: 1.6.5(@vanilla-extract/css@1.17.5)
       "@vanilla-extract/vite-plugin":
         specifier: ^3.9.5
-        version: 3.9.5(@types/node@24.10.1)(vite@7.3.1(@types/node@24.10.1))
+        version: 3.9.5(@types/node@24.10.1)(vite@5.4.21(@types/node@24.10.1))
       "@vitejs/plugin-react":
         specifier: ^4.0.4
-        version: 4.2.1(vite@7.3.1(@types/node@24.10.1))
+        version: 4.2.1(vite@5.4.21(@types/node@24.10.1))
       chromatic:
         specifier: ^11.3.0
         version: 11.3.0
@@ -188,11 +186,11 @@ importers:
         specifier: ^5.1.6
         version: 5.3.3
       vite:
-        specifier: ">=5.4.21"
-        version: 7.3.1(@types/node@24.10.1)
+        specifier: ^5.0.0
+        version: 5.4.21(@types/node@24.10.1)
       vite-plugin-dts:
         specifier: ^3.4.0
-        version: 3.8.1(@types/node@24.10.1)(rollup@4.52.3)(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))
+        version: 3.8.1(@types/node@24.10.1)(rollup@4.52.3)(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))
       vitest:
         specifier: ^1.0.4
         version: 1.6.1(@types/node@24.10.1)(jsdom@23.0.1)
@@ -1523,12 +1521,12 @@ packages:
     cpu: [ppc64]
     os: [aix]
 
-  "@esbuild/aix-ppc64@0.27.2":
+  "@esbuild/aix-ppc64@0.21.5":
     resolution:
       {
-        integrity: sha512-GZMB+a0mOMZs4MpDbj8RJp4cw+w1WV5NYD6xzgvzUJ5Ek2jerwfO2eADyI6ExDSUED+1X8aMbegahsJi+8mgpw==,
+        integrity: sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVAlF/AM1tHPLsf5STom9rwtjE4hKAF20FfXXNTFqEYXyJNWh1GiZedQ==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [ppc64]
     os: [aix]
 
@@ -1541,12 +1539,12 @@ packages:
     cpu: [arm64]
     os: [android]
 
-  "@esbuild/android-arm64@0.27.2":
+  "@esbuild/android-arm64@0.21.5":
     resolution:
       {
-        integrity: sha512-pvz8ZZ7ot/RBphf8fv60ljmaoydPU12VuXHImtAs0XhLLw+EXBi2BLe3OYSBslR4rryHvweW5gmkKFwTiFy6KA==,
+        integrity: sha512-c0uX9VAUBQ7dTDCjq+wdyGLowMdtR/GoC2U5IYk/7D1H1JYC0qseD7+11iMP2mRLN9RcCMRcjC4YMclCzGwS/A==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm64]
     os: [android]
 
@@ -1559,12 +1557,12 @@ packages:
     cpu: [arm]
     os: [android]
 
-  "@esbuild/android-arm@0.27.2":
+  "@esbuild/android-arm@0.21.5":
     resolution:
       {
-        integrity: sha512-DVNI8jlPa7Ujbr1yjU2PfUSRtAUZPG9I1RwW4F4xFB1Imiu2on0ADiI/c3td+KmDtVKNbi+nffGDQMfcIMkwIA==,
+        integrity: sha512-vCPvzSjpPHEi1siZdlvAlsPxXl7WbOVUBBAowWug4rJHb68Ox8KualB+1ocNvT5fjv6wpkX6o/iEpbDrf68zcg==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm]
     os: [android]
 
@@ -1577,12 +1575,12 @@ packages:
     cpu: [x64]
     os: [android]
 
-  "@esbuild/android-x64@0.27.2":
+  "@esbuild/android-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-z8Ank4Byh4TJJOh4wpz8g2vDy75zFL0TlZlkUkEwYXuPSgX8yzep596n6mT7905kA9uHZsf/o2OJZubl2l3M7A==,
+        integrity: sha512-D7aPRUUNHRBwHxzxRvp856rjUHRFW1SdQATKXH2hqA0kAZb1hKmi02OpYRacl0TxIGz/ZmXWlbZgjwWYaCakTA==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [android]
 
@@ -1595,12 +1593,12 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  "@esbuild/darwin-arm64@0.27.2":
+  "@esbuild/darwin-arm64@0.21.5":
     resolution:
       {
-        integrity: sha512-davCD2Zc80nzDVRwXTcQP/28fiJbcOwvdolL0sOiOsbwBa72kegmVU0Wrh1MYrbuCL98Omp5dVhQFWRKR2ZAlg==,
+        integrity: sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O9wclZ7kUMv2WRFr4HKjXp/5t8JZ11QbQfUS6/cRCKGwYhtNAY88kQ==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm64]
     os: [darwin]
 
@@ -1613,12 +1611,12 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  "@esbuild/darwin-x64@0.27.2":
+  "@esbuild/darwin-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-ZxtijOmlQCBWGwbVmwOF/UCzuGIbUkqB1faQRf5akQmxRJ1ujusWsb3CVfk/9iZKr2L5SMU5wPBi1UWbvL+VQA==,
+        integrity: sha512-se/JjF8NlmKVG4kNIuyWMV/22ZaerB+qaSi5MdrXtd6R08kvs2qCN4C09miupktDitvh8jRFflwGFBQcxZRjbw==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [darwin]
 
@@ -1631,12 +1629,12 @@ packages:
     cpu: [arm64]
     os: [freebsd]
 
-  "@esbuild/freebsd-arm64@0.27.2":
+  "@esbuild/freebsd-arm64@0.21.5":
     resolution:
       {
-        integrity: sha512-lS/9CN+rgqQ9czogxlMcBMGd+l8Q3Nj1MFQwBZJyoEKI50XGxwuzznYdwcav6lpOGv5BqaZXqvBSiB/kJ5op+g==,
+        integrity: sha512-5JcRxxRDUJLX8JXp/wcBCy3pENnCgBR9bN6JsY4OmhfUtIHe3ZW0mawA7+RDAcMLrMIZaf03NlQiX9DGyB8h4g==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm64]
     os: [freebsd]
 
@@ -1649,12 +1647,12 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
-  "@esbuild/freebsd-x64@0.27.2":
+  "@esbuild/freebsd-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-tAfqtNYb4YgPnJlEFu4c212HYjQWSO/w/h/lQaBK7RbwGIkBOuNKQI9tqWzx7Wtp7bTPaGC6MJvWI608P3wXYA==,
+        integrity: sha512-J95kNBj1zkbMXtHVH29bBriQygMXqoVQOQYA+ISs0/2l3T9/kj42ow2mpqerRBxDJnmkUDCaQT/dfNXWX/ZZCQ==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [freebsd]
 
@@ -1667,12 +1665,12 @@ packages:
     cpu: [arm64]
     os: [linux]
 
-  "@esbuild/linux-arm64@0.27.2":
+  "@esbuild/linux-arm64@0.21.5":
     resolution:
       {
-        integrity: sha512-hYxN8pr66NsCCiRFkHUAsxylNOcAQaxSSkHMMjcpx0si13t1LHFphxJZUiGwojB1a/Hd5OiPIqDdXONia6bhTw==,
+        integrity: sha512-ibKvmyYzKsBeX8d8I7MH/TMfWDXBF3db4qM6sy+7re0YXya+K1cem3on9XgdT2EQGMu4hQyZhan7TeQ8XkGp4Q==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm64]
     os: [linux]
 
@@ -1685,12 +1683,12 @@ packages:
     cpu: [arm]
     os: [linux]
 
-  "@esbuild/linux-arm@0.27.2":
+  "@esbuild/linux-arm@0.21.5":
     resolution:
       {
-        integrity: sha512-vWfq4GaIMP9AIe4yj1ZUW18RDhx6EPQKjwe7n8BbIecFtCQG4CfHGaHuh7fdfq+y3LIA2vGS/o9ZBGVxIDi9hw==,
+        integrity: sha512-bPb5AHZtbeNGjCKVZ9UGqGwo8EUu4cLq68E95A53KlxAPRmUyYv2D6F0uUI65XisGOL1hBP5mTronbgo+0bFcA==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm]
     os: [linux]
 
@@ -1703,12 +1701,12 @@ packages:
     cpu: [ia32]
     os: [linux]
 
-  "@esbuild/linux-ia32@0.27.2":
+  "@esbuild/linux-ia32@0.21.5":
     resolution:
       {
-        integrity: sha512-MJt5BRRSScPDwG2hLelYhAAKh9imjHK5+NE/tvnRLbIqUWa+0E9N4WNMjmp/kXXPHZGqPLxggwVhz7QP8CTR8w==,
+        integrity: sha512-YvjXDqLRqPDl2dvRODYmmhz4rPeVKYvppfGYKSNGdyZkA01046pLWyRKKI3ax8fbJoK5QbxblURkwK/MWY18Tg==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [ia32]
     os: [linux]
 
@@ -1721,12 +1719,12 @@ packages:
     cpu: [loong64]
     os: [linux]
 
-  "@esbuild/linux-loong64@0.27.2":
+  "@esbuild/linux-loong64@0.21.5":
     resolution:
       {
-        integrity: sha512-lugyF1atnAT463aO6KPshVCJK5NgRnU4yb3FUumyVz+cGvZbontBgzeGFO1nF+dPueHD367a2ZXe1NtUkAjOtg==,
+        integrity: sha512-uHf1BmMG8qEvzdrzAqg2SIG/02+4/DHB6a9Kbya0XDvwDEKCoC8ZRWI5JJvNdUjtciBGFQ5PuBlpEOXQj+JQSg==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [loong64]
     os: [linux]
 
@@ -1739,12 +1737,12 @@ packages:
     cpu: [mips64el]
     os: [linux]
 
-  "@esbuild/linux-mips64el@0.27.2":
+  "@esbuild/linux-mips64el@0.21.5":
     resolution:
       {
-        integrity: sha512-nlP2I6ArEBewvJ2gjrrkESEZkB5mIoaTswuqNFRv/WYd+ATtUpe9Y09RnJvgvdag7he0OWgEZWhviS1OTOKixw==,
+        integrity: sha512-IajOmO+KJK23bj52dFSNCMsz1QP1DqM6cwLUv3W1QwyxkyIWecfafnI555fvSGqEKwjMXVLokcV5ygHW5b3Jbg==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [mips64el]
     os: [linux]
 
@@ -1757,12 +1755,12 @@ packages:
     cpu: [ppc64]
     os: [linux]
 
-  "@esbuild/linux-ppc64@0.27.2":
+  "@esbuild/linux-ppc64@0.21.5":
     resolution:
       {
-        integrity: sha512-C92gnpey7tUQONqg1n6dKVbx3vphKtTHJaNG2Ok9lGwbZil6DrfyecMsp9CrmXGQJmZ7iiVXvvZH6Ml5hL6XdQ==,
+        integrity: sha512-1hHV/Z4OEfMwpLO8rp7CvlhBDnjsC3CttJXIhBi+5Aj5r+MBvy4egg7wCbe//hSsT+RvDAG7s81tAvpL2XAE4w==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [ppc64]
     os: [linux]
 
@@ -1775,12 +1773,12 @@ packages:
     cpu: [riscv64]
     os: [linux]
 
-  "@esbuild/linux-riscv64@0.27.2":
+  "@esbuild/linux-riscv64@0.21.5":
     resolution:
       {
-        integrity: sha512-B5BOmojNtUyN8AXlK0QJyvjEZkWwy/FKvakkTDCziX95AowLZKR6aCDhG7LeF7uMCXEJqwa8Bejz5LTPYm8AvA==,
+        integrity: sha512-2HdXDMd9GMgTGrPWnJzP2ALSokE/0O5HhTUvWIbD3YdjME8JwvSCnNGBnTThKGEB91OZhzrJ4qIIxk/SBmyDDA==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [riscv64]
     os: [linux]
 
@@ -1793,12 +1791,12 @@ packages:
     cpu: [s390x]
     os: [linux]
 
-  "@esbuild/linux-s390x@0.27.2":
+  "@esbuild/linux-s390x@0.21.5":
     resolution:
       {
-        integrity: sha512-p4bm9+wsPwup5Z8f4EpfN63qNagQ47Ua2znaqGH6bqLlmJ4bx97Y9JdqxgGZ6Y8xVTixUnEkoKSHcpRlDnNr5w==,
+        integrity: sha512-zus5sxzqBJD3eXxwvjN1yQkRepANgxE9lgOW2qLnmr8ikMTphkjgXu1HR01K4FJg8h1kEEDAqDcZQtbrRnB41A==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [s390x]
     os: [linux]
 
@@ -1811,23 +1809,14 @@ packages:
     cpu: [x64]
     os: [linux]
 
-  "@esbuild/linux-x64@0.27.2":
+  "@esbuild/linux-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-uwp2Tip5aPmH+NRUwTcfLb+W32WXjpFejTIOWZFw/v7/KnpCDKG66u4DLcurQpiYTiYwQ9B7KOeMJvLCu/OvbA==,
+        integrity: sha512-1rYdTpyv03iycF1+BhzrzQJCdOuAOtaqHTWJZCWvijKD2N5Xu0TtVC8/+1faWqcP9iBCWOmjmhoH94dH82BxPQ==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [linux]
-
-  "@esbuild/netbsd-arm64@0.27.2":
-    resolution:
-      {
-        integrity: sha512-Kj6DiBlwXrPsCRDeRvGAUb/LNrBASrfqAIok+xB0LxK8CHqxZ037viF13ugfsIpePH93mX7xfJp97cyDuTZ3cw==,
-      }
-    engines: { node: ">=18" }
-    cpu: [arm64]
-    os: [netbsd]
 
   "@esbuild/netbsd-x64@0.19.12":
     resolution:
@@ -1838,23 +1827,14 @@ packages:
     cpu: [x64]
     os: [netbsd]
 
-  "@esbuild/netbsd-x64@0.27.2":
+  "@esbuild/netbsd-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-HwGDZ0VLVBY3Y+Nw0JexZy9o/nUAWq9MlV7cahpaXKW6TOzfVno3y3/M8Ga8u8Yr7GldLOov27xiCnqRZf0tCA==,
+        integrity: sha512-Woi2MXzXjMULccIwMnLciyZH4nCIMpWQAs049KEeMvOcNADVxo0UBIQPfSmxB3CWKedngg7sWZdLvLczpe0tLg==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [netbsd]
-
-  "@esbuild/openbsd-arm64@0.27.2":
-    resolution:
-      {
-        integrity: sha512-DNIHH2BPQ5551A7oSHD0CKbwIA/Ox7+78/AWkbS5QoRzaqlev2uFayfSxq68EkonB+IKjiuxBFoV8ESJy8bOHA==,
-      }
-    engines: { node: ">=18" }
-    cpu: [arm64]
-    os: [openbsd]
 
   "@esbuild/openbsd-x64@0.19.12":
     resolution:
@@ -1865,23 +1845,14 @@ packages:
     cpu: [x64]
     os: [openbsd]
 
-  "@esbuild/openbsd-x64@0.27.2":
+  "@esbuild/openbsd-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-/it7w9Nb7+0KFIzjalNJVR5bOzA9Vay+yIPLVHfIQYG/j+j9VTH84aNB8ExGKPU4AzfaEvN9/V4HV+F+vo8OEg==,
+        integrity: sha512-HLNNw99xsvx12lFBUwoT8EVCsSvRNDVxNpjZ7bPn947b8gJPzeHWyNVhFsaerc0n3TsbOINvRP2byTZ5LKezow==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [openbsd]
-
-  "@esbuild/openharmony-arm64@0.27.2":
-    resolution:
-      {
-        integrity: sha512-LRBbCmiU51IXfeXk59csuX/aSaToeG7w48nMwA6049Y4J4+VbWALAuXcs+qcD04rHDuSCSRKdmY63sruDS5qag==,
-      }
-    engines: { node: ">=18" }
-    cpu: [arm64]
-    os: [openharmony]
 
   "@esbuild/sunos-x64@0.19.12":
     resolution:
@@ -1892,12 +1863,12 @@ packages:
     cpu: [x64]
     os: [sunos]
 
-  "@esbuild/sunos-x64@0.27.2":
+  "@esbuild/sunos-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-kMtx1yqJHTmqaqHPAzKCAkDaKsffmXkPHThSfRwZGyuqyIeBvf08KSsYXl+abf5HDAPMJIPnbBfXvP2ZC2TfHg==,
+        integrity: sha512-6+gjmFpfy0BHU5Tpptkuh8+uw3mnrvgs+dSPQXQOv3ekbordwnzTVEb4qnIvQcYXq6gzkyTnoZ9dZG+D4garKg==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [sunos]
 
@@ -1910,12 +1881,12 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  "@esbuild/win32-arm64@0.27.2":
+  "@esbuild/win32-arm64@0.21.5":
     resolution:
       {
-        integrity: sha512-Yaf78O/B3Kkh+nKABUF++bvJv5Ijoy9AN1ww904rOXZFLWVc5OLOfL56W+C8F9xn5JQZa3UX6m+IktJnIb1Jjg==,
+        integrity: sha512-Z0gOTd75VvXqyq7nsl93zwahcTROgqvuAcYDUr+vOv8uHhNSKROyU961kgtCD1e95IqPKSQKH7tBTslnS3tA8A==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [arm64]
     os: [win32]
 
@@ -1928,12 +1899,12 @@ packages:
     cpu: [ia32]
     os: [win32]
 
-  "@esbuild/win32-ia32@0.27.2":
+  "@esbuild/win32-ia32@0.21.5":
     resolution:
       {
-        integrity: sha512-Iuws0kxo4yusk7sw70Xa2E2imZU5HoixzxfGCdxwBdhiDgt9vX9VUCBhqcwY7/uh//78A1hMkkROMJq9l27oLQ==,
+        integrity: sha512-SWXFF1CL2RVNMaVs+BBClwtfZSvDgtL//G/smwAc5oVK/UPu2Gu9tIaRgFmYFFKrmg3SyAjSrElf0TiJ1v8fYA==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [ia32]
     os: [win32]
 
@@ -1946,12 +1917,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  "@esbuild/win32-x64@0.27.2":
+  "@esbuild/win32-x64@0.21.5":
     resolution:
       {
-        integrity: sha512-sRdU18mcKf7F+YgheI/zGf5alZatMUTKj/jNS6l744f9u3WFu4v7twcUI9vu4mknF4Y9aDlblIie0IM+5xxaqQ==,
+        integrity: sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknmXs98FYDfGE4wP9ClFV98nyKrzJKVPMhdDnjzLhdUyMX4PsQAPjwIw==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     cpu: [x64]
     os: [win32]
 
@@ -2082,7 +2053,7 @@ packages:
       }
     peerDependencies:
       typescript: ">= 4.3.x"
-      vite: ">=5.4.21"
+      vite: ^3.0.0 || ^4.0.0 || ^5.0.0
     peerDependenciesMeta:
       typescript:
         optional: true
@@ -3054,7 +3025,7 @@ packages:
     peerDependencies:
       "@preact/preset-vite": "*"
       typescript: ">= 4.3.x"
-      vite: ">=5.4.21"
+      vite: ^4.0.0 || ^5.0.0
       vite-plugin-glimmerx: "*"
     peerDependenciesMeta:
       "@preact/preset-vite":
@@ -3222,7 +3193,7 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0
-      vite: ">=5.4.21"
+      vite: ^4.0.0 || ^5.0.0
 
   "@storybook/react@8.0.5":
     resolution:
@@ -3876,7 +3847,7 @@ packages:
         integrity: sha512-CWI/CtrVW6i3HKccI6T7uGQkTJ8bd8Xl2UMBg3Pkr7dwWMmavXTeucV0I9KSbmXaYXSbEj+Q8c9y0xAZwtmTig==,
       }
     peerDependencies:
-      vite: ">=5.4.21"
+      vite: ^2.2.3 || ^3.0.0 || ^4.0.3 || ^5.0.0
 
   "@vitejs/plugin-react@4.2.1":
     resolution:
@@ -3885,7 +3856,7 @@ packages:
       }
     engines: { node: ^14.18.0 || >=16.0.0 }
     peerDependencies:
-      vite: ">=5.4.21"
+      vite: ^4.2.0 || ^5.0.0
 
   "@vitest/expect@1.3.1":
     resolution:
@@ -3989,7 +3960,7 @@ packages:
       }
     engines: { node: ">=14.15.0" }
     peerDependencies:
-      esbuild: ">=0.25.0"
+      esbuild: ">=0.10.0"
 
   "@yarnpkg/fslib@2.10.3":
     resolution:
@@ -5586,7 +5557,7 @@ packages:
         integrity: sha512-+4G/XmakeBAsvJuDugJvtyF1x+XJT4FMocynNpxrvEBViirpfUn2PgNpCHedfWhF4WokNsO/OvMKrmJOIJsI5A==,
       }
     peerDependencies:
-      esbuild: ">=0.25.0"
+      esbuild: ">=0.12 <1"
 
   esbuild@0.19.12:
     resolution:
@@ -5596,12 +5567,12 @@ packages:
     engines: { node: ">=12" }
     hasBin: true
 
-  esbuild@0.27.2:
+  esbuild@0.21.5:
     resolution:
       {
-        integrity: sha512-HyNQImnsOC7X9PMNaCIeAm4ISCQXs5a5YasTXVliKv4uuBo1dKrG0A+uQS8M5eXjVMnLg3WgXaKvprHlFJQffw==,
+        integrity: sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZq8S9J/EpkhB2HzKXq4SNFZE3+NK93JYxc8VMSep+lOUSC/RVKaBqw==,
       }
-    engines: { node: ">=18" }
+    engines: { node: ">=12" }
     hasBin: true
 
   escalade@3.1.2:
@@ -5944,18 +5915,6 @@ packages:
       {
         integrity: sha512-sRVD3lWVIXWg6By68ZN7vho9a1pQcN/WBFaAAsDDFzlJjvoGx0P8z7V1t72grFJfJhu3YPZBuu25f7Kaw2jN1w==,
       }
-
-  fdir@6.5.0:
-    resolution:
-      {
-        integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==,
-      }
-    engines: { node: ">=12.0.0" }
-    peerDependencies:
-      picomatch: ^3 || ^4
-    peerDependenciesMeta:
-      picomatch:
-        optional: true
 
   fetch-retry@5.0.6:
     resolution:
@@ -8417,13 +8376,6 @@ packages:
       }
     engines: { node: ">=8.6" }
 
-  picomatch@4.0.3:
-    resolution:
-      {
-        integrity: sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==,
-      }
-    engines: { node: ">=12" }
-
   pidtree@0.3.1:
     resolution:
       {
@@ -9755,13 +9707,6 @@ packages:
         integrity: sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==,
       }
 
-  tinyglobby@0.2.15:
-    resolution:
-      {
-        integrity: sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==,
-      }
-    engines: { node: ">=12.0.0" }
-
   tinypool@0.8.4:
     resolution:
       {
@@ -10297,34 +10242,29 @@ packages:
     engines: { node: ^14.18.0 || >=16.0.0 }
     peerDependencies:
       typescript: "*"
-      vite: ">=5.4.21"
+      vite: "*"
     peerDependenciesMeta:
       vite:
         optional: true
 
-  vite@7.3.1:
+  vite@5.4.21:
     resolution:
       {
-        integrity: sha512-w+N7Hifpc3gRjZ63vYBXA56dvvRlNWRczTdmCBBa+CotUzAPf5b7YMdMR/8CQoeYE5LX3W4wj6RYTgonm1b9DA==,
+        integrity: sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWbyUcpXXUA1u+GNUKoROi9byOJ8M0nHbHYHkYICiMlqxkg1KkYmm25Sw==,
       }
-    engines: { node: ^20.19.0 || >=22.12.0 }
+    engines: { node: ^18.0.0 || >=20.0.0 }
     hasBin: true
     peerDependencies:
-      "@types/node": ^20.19.0 || >=22.12.0
-      jiti: ">=1.21.0"
-      less: ^4.0.0
+      "@types/node": ^18.0.0 || >=20.0.0
+      less: "*"
       lightningcss: ^1.21.0
-      sass: ^1.70.0
-      sass-embedded: ^1.70.0
-      stylus: ">=0.54.8"
-      sugarss: ^5.0.0
-      terser: ^5.16.0
-      tsx: ^4.8.1
-      yaml: ^2.4.2
+      sass: "*"
+      sass-embedded: "*"
+      stylus: "*"
+      sugarss: "*"
+      terser: ^5.4.0
     peerDependenciesMeta:
       "@types/node":
-        optional: true
-      jiti:
         optional: true
       less:
         optional: true
@@ -10339,10 +10279,6 @@ packages:
       sugarss:
         optional: true
       terser:
-        optional: true
-      tsx:
-        optional: true
-      yaml:
         optional: true
 
   vitest@1.6.1:
@@ -11818,148 +11754,139 @@ snapshots:
   "@esbuild/aix-ppc64@0.19.12":
     optional: true
 
-  "@esbuild/aix-ppc64@0.27.2":
+  "@esbuild/aix-ppc64@0.21.5":
     optional: true
 
   "@esbuild/android-arm64@0.19.12":
     optional: true
 
-  "@esbuild/android-arm64@0.27.2":
+  "@esbuild/android-arm64@0.21.5":
     optional: true
 
   "@esbuild/android-arm@0.19.12":
     optional: true
 
-  "@esbuild/android-arm@0.27.2":
+  "@esbuild/android-arm@0.21.5":
     optional: true
 
   "@esbuild/android-x64@0.19.12":
     optional: true
 
-  "@esbuild/android-x64@0.27.2":
+  "@esbuild/android-x64@0.21.5":
     optional: true
 
   "@esbuild/darwin-arm64@0.19.12":
     optional: true
 
-  "@esbuild/darwin-arm64@0.27.2":
+  "@esbuild/darwin-arm64@0.21.5":
     optional: true
 
   "@esbuild/darwin-x64@0.19.12":
     optional: true
 
-  "@esbuild/darwin-x64@0.27.2":
+  "@esbuild/darwin-x64@0.21.5":
     optional: true
 
   "@esbuild/freebsd-arm64@0.19.12":
     optional: true
 
-  "@esbuild/freebsd-arm64@0.27.2":
+  "@esbuild/freebsd-arm64@0.21.5":
     optional: true
 
   "@esbuild/freebsd-x64@0.19.12":
     optional: true
 
-  "@esbuild/freebsd-x64@0.27.2":
+  "@esbuild/freebsd-x64@0.21.5":
     optional: true
 
   "@esbuild/linux-arm64@0.19.12":
     optional: true
 
-  "@esbuild/linux-arm64@0.27.2":
+  "@esbuild/linux-arm64@0.21.5":
     optional: true
 
   "@esbuild/linux-arm@0.19.12":
     optional: true
 
-  "@esbuild/linux-arm@0.27.2":
+  "@esbuild/linux-arm@0.21.5":
     optional: true
 
   "@esbuild/linux-ia32@0.19.12":
     optional: true
 
-  "@esbuild/linux-ia32@0.27.2":
+  "@esbuild/linux-ia32@0.21.5":
     optional: true
 
   "@esbuild/linux-loong64@0.19.12":
     optional: true
 
-  "@esbuild/linux-loong64@0.27.2":
+  "@esbuild/linux-loong64@0.21.5":
     optional: true
 
   "@esbuild/linux-mips64el@0.19.12":
     optional: true
 
-  "@esbuild/linux-mips64el@0.27.2":
+  "@esbuild/linux-mips64el@0.21.5":
     optional: true
 
   "@esbuild/linux-ppc64@0.19.12":
     optional: true
 
-  "@esbuild/linux-ppc64@0.27.2":
+  "@esbuild/linux-ppc64@0.21.5":
     optional: true
 
   "@esbuild/linux-riscv64@0.19.12":
     optional: true
 
-  "@esbuild/linux-riscv64@0.27.2":
+  "@esbuild/linux-riscv64@0.21.5":
     optional: true
 
   "@esbuild/linux-s390x@0.19.12":
     optional: true
 
-  "@esbuild/linux-s390x@0.27.2":
+  "@esbuild/linux-s390x@0.21.5":
     optional: true
 
   "@esbuild/linux-x64@0.19.12":
     optional: true
 
-  "@esbuild/linux-x64@0.27.2":
-    optional: true
-
-  "@esbuild/netbsd-arm64@0.27.2":
+  "@esbuild/linux-x64@0.21.5":
     optional: true
 
   "@esbuild/netbsd-x64@0.19.12":
     optional: true
 
-  "@esbuild/netbsd-x64@0.27.2":
-    optional: true
-
-  "@esbuild/openbsd-arm64@0.27.2":
+  "@esbuild/netbsd-x64@0.21.5":
     optional: true
 
   "@esbuild/openbsd-x64@0.19.12":
     optional: true
 
-  "@esbuild/openbsd-x64@0.27.2":
-    optional: true
-
-  "@esbuild/openharmony-arm64@0.27.2":
+  "@esbuild/openbsd-x64@0.21.5":
     optional: true
 
   "@esbuild/sunos-x64@0.19.12":
     optional: true
 
-  "@esbuild/sunos-x64@0.27.2":
+  "@esbuild/sunos-x64@0.21.5":
     optional: true
 
   "@esbuild/win32-arm64@0.19.12":
     optional: true
 
-  "@esbuild/win32-arm64@0.27.2":
+  "@esbuild/win32-arm64@0.21.5":
     optional: true
 
   "@esbuild/win32-ia32@0.19.12":
     optional: true
 
-  "@esbuild/win32-ia32@0.27.2":
+  "@esbuild/win32-ia32@0.21.5":
     optional: true
 
   "@esbuild/win32-x64@0.19.12":
     optional: true
 
-  "@esbuild/win32-x64@0.27.2":
+  "@esbuild/win32-x64@0.21.5":
     optional: true
 
   "@eslint-community/eslint-utils@4.4.0(eslint@8.56.0)":
@@ -12039,13 +11966,13 @@ snapshots:
       "@types/yargs": 17.0.32
       chalk: 4.1.2
 
-  "@joshwooding/vite-plugin-react-docgen-typescript@0.3.0(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))":
+  "@joshwooding/vite-plugin-react-docgen-typescript@0.3.0(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))":
     dependencies:
       glob: 7.2.3
       glob-promise: 4.2.2(glob@7.2.3)
       magic-string: 0.27.0
       react-docgen-typescript: 2.2.2(typescript@5.3.3)
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     optionalDependencies:
       typescript: 5.3.3
 
@@ -12878,10 +12805,10 @@ snapshots:
       "@storybook/manager": 8.0.5
       "@storybook/node-logger": 8.0.5
       "@types/ejs": 3.1.5
-      "@yarnpkg/esbuild-plugin-pnp": 3.0.0-rc.15(esbuild@0.27.2)
+      "@yarnpkg/esbuild-plugin-pnp": 3.0.0-rc.15(esbuild@0.19.12)
       browser-assert: 1.2.1
       ejs: 3.1.10
-      esbuild: 0.27.2
+      esbuild: 0.19.12
       esbuild-plugin-alias: 0.2.1
       express: 4.21.2
       fs-extra: 11.2.0
@@ -12891,7 +12818,7 @@ snapshots:
       - encoding
       - supports-color
 
-  "@storybook/builder-vite@8.0.5(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))":
+  "@storybook/builder-vite@8.0.5(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))":
     dependencies:
       "@storybook/channels": 8.0.5
       "@storybook/client-logger": 8.0.5
@@ -12910,7 +12837,7 @@ snapshots:
       fs-extra: 11.2.0
       magic-string: 0.30.8
       ts-dedent: 2.2.0
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     optionalDependencies:
       typescript: 5.3.3
     transitivePeerDependencies:
@@ -13025,8 +12952,8 @@ snapshots:
       "@yarnpkg/libzip": 2.3.0
       chalk: 4.1.2
       cross-spawn: 7.0.6
-      esbuild: 0.27.2
-      esbuild-register: 3.5.0(esbuild@0.27.2)
+      esbuild: 0.19.12
+      esbuild-register: 3.5.0(esbuild@0.19.12)
       execa: 5.1.1
       file-system-cache: 2.3.0
       find-cache-dir: 3.3.2
@@ -13216,11 +13143,11 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  "@storybook/react-vite@8.0.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(rollup@4.52.3)(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))":
+  "@storybook/react-vite@8.0.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(rollup@4.52.3)(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))":
     dependencies:
-      "@joshwooding/vite-plugin-react-docgen-typescript": 0.3.0(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))
+      "@joshwooding/vite-plugin-react-docgen-typescript": 0.3.0(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))
       "@rollup/pluginutils": 5.1.0(rollup@4.52.3)
-      "@storybook/builder-vite": 8.0.5(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1))
+      "@storybook/builder-vite": 8.0.5(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1))
       "@storybook/node-logger": 8.0.5
       "@storybook/react": 8.0.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(typescript@5.3.3)
       find-up: 5.0.0
@@ -13230,7 +13157,7 @@ snapshots:
       react-dom: 18.2.0(react@18.2.0)
       resolve: 1.22.8
       tsconfig-paths: 4.2.0
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     transitivePeerDependencies:
       - "@preact/preset-vite"
       - encoding
@@ -13738,12 +13665,11 @@ snapshots:
       lodash: 4.17.21
       mlly: 1.8.0
       outdent: 0.8.0
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
       vite-node: 1.6.1(@types/node@24.10.1)
     transitivePeerDependencies:
       - "@types/node"
       - babel-plugin-macros
-      - jiti
       - less
       - lightningcss
       - sass
@@ -13752,8 +13678,6 @@ snapshots:
       - sugarss
       - supports-color
       - terser
-      - tsx
-      - yaml
 
   "@vanilla-extract/private@1.0.9": {}
 
@@ -13765,17 +13689,16 @@ snapshots:
     dependencies:
       "@vanilla-extract/css": 1.17.5
 
-  "@vanilla-extract/vite-plugin@3.9.5(@types/node@24.10.1)(vite@7.3.1(@types/node@24.10.1))":
+  "@vanilla-extract/vite-plugin@3.9.5(@types/node@24.10.1)(vite@5.4.21(@types/node@24.10.1))":
     dependencies:
       "@vanilla-extract/integration": 6.5.0(@types/node@24.10.1)
       outdent: 0.8.0
       postcss: 8.5.6
       postcss-load-config: 4.0.2(postcss@8.5.6)
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     transitivePeerDependencies:
       - "@types/node"
       - babel-plugin-macros
-      - jiti
       - less
       - lightningcss
       - sass
@@ -13785,17 +13708,15 @@ snapshots:
       - supports-color
       - terser
       - ts-node
-      - tsx
-      - yaml
 
-  "@vitejs/plugin-react@4.2.1(vite@7.3.1(@types/node@24.10.1))":
+  "@vitejs/plugin-react@4.2.1(vite@5.4.21(@types/node@24.10.1))":
     dependencies:
       "@babel/core": 7.23.7
       "@babel/plugin-transform-react-jsx-self": 7.23.3(@babel/core@7.23.7)
       "@babel/plugin-transform-react-jsx-source": 7.23.3(@babel/core@7.23.7)
       "@types/babel__core": 7.20.5
       react-refresh: 0.14.0
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -13887,9 +13808,9 @@ snapshots:
 
   "@vue/shared@3.4.21": {}
 
-  "@yarnpkg/esbuild-plugin-pnp@3.0.0-rc.15(esbuild@0.27.2)":
+  "@yarnpkg/esbuild-plugin-pnp@3.0.0-rc.15(esbuild@0.19.12)":
     dependencies:
-      esbuild: 0.27.2
+      esbuild: 0.19.12
       tslib: 2.6.2
 
   "@yarnpkg/fslib@2.10.3":
@@ -14941,10 +14862,10 @@ snapshots:
 
   esbuild-plugin-alias@0.2.1: {}
 
-  esbuild-register@3.5.0(esbuild@0.27.2):
+  esbuild-register@3.5.0(esbuild@0.19.12):
     dependencies:
       debug: 4.4.1
-      esbuild: 0.27.2
+      esbuild: 0.19.12
     transitivePeerDependencies:
       - supports-color
 
@@ -14974,34 +14895,31 @@ snapshots:
       "@esbuild/win32-ia32": 0.19.12
       "@esbuild/win32-x64": 0.19.12
 
-  esbuild@0.27.2:
+  esbuild@0.21.5:
     optionalDependencies:
-      "@esbuild/aix-ppc64": 0.27.2
-      "@esbuild/android-arm": 0.27.2
-      "@esbuild/android-arm64": 0.27.2
-      "@esbuild/android-x64": 0.27.2
-      "@esbuild/darwin-arm64": 0.27.2
-      "@esbuild/darwin-x64": 0.27.2
-      "@esbuild/freebsd-arm64": 0.27.2
-      "@esbuild/freebsd-x64": 0.27.2
-      "@esbuild/linux-arm": 0.27.2
-      "@esbuild/linux-arm64": 0.27.2
-      "@esbuild/linux-ia32": 0.27.2
-      "@esbuild/linux-loong64": 0.27.2
-      "@esbuild/linux-mips64el": 0.27.2
-      "@esbuild/linux-ppc64": 0.27.2
-      "@esbuild/linux-riscv64": 0.27.2
-      "@esbuild/linux-s390x": 0.27.2
-      "@esbuild/linux-x64": 0.27.2
-      "@esbuild/netbsd-arm64": 0.27.2
-      "@esbuild/netbsd-x64": 0.27.2
-      "@esbuild/openbsd-arm64": 0.27.2
-      "@esbuild/openbsd-x64": 0.27.2
-      "@esbuild/openharmony-arm64": 0.27.2
-      "@esbuild/sunos-x64": 0.27.2
-      "@esbuild/win32-arm64": 0.27.2
-      "@esbuild/win32-ia32": 0.27.2
-      "@esbuild/win32-x64": 0.27.2
+      "@esbuild/aix-ppc64": 0.21.5
+      "@esbuild/android-arm": 0.21.5
+      "@esbuild/android-arm64": 0.21.5
+      "@esbuild/android-x64": 0.21.5
+      "@esbuild/darwin-arm64": 0.21.5
+      "@esbuild/darwin-x64": 0.21.5
+      "@esbuild/freebsd-arm64": 0.21.5
+      "@esbuild/freebsd-x64": 0.21.5
+      "@esbuild/linux-arm": 0.21.5
+      "@esbuild/linux-arm64": 0.21.5
+      "@esbuild/linux-ia32": 0.21.5
+      "@esbuild/linux-loong64": 0.21.5
+      "@esbuild/linux-mips64el": 0.21.5
+      "@esbuild/linux-ppc64": 0.21.5
+      "@esbuild/linux-riscv64": 0.21.5
+      "@esbuild/linux-s390x": 0.21.5
+      "@esbuild/linux-x64": 0.21.5
+      "@esbuild/netbsd-x64": 0.21.5
+      "@esbuild/openbsd-x64": 0.21.5
+      "@esbuild/sunos-x64": 0.21.5
+      "@esbuild/win32-arm64": 0.21.5
+      "@esbuild/win32-ia32": 0.21.5
+      "@esbuild/win32-x64": 0.21.5
 
   escalade@3.1.2: {}
 
@@ -15335,10 +15253,6 @@ snapshots:
   fastq@1.17.1:
     dependencies:
       reusify: 1.0.4
-
-  fdir@6.5.0(picomatch@4.0.3):
-    optionalDependencies:
-      picomatch: 4.0.3
 
   fetch-retry@5.0.6: {}
 
@@ -16755,8 +16669,6 @@ snapshots:
 
   picomatch@2.3.1: {}
 
-  picomatch@4.0.3: {}
-
   pidtree@0.3.1: {}
 
   pidtree@0.6.0: {}
@@ -17666,11 +17578,6 @@ snapshots:
 
   tinybench@2.9.0: {}
 
-  tinyglobby@0.2.15:
-    dependencies:
-      fdir: 6.5.0(picomatch@4.0.3)
-      picomatch: 4.0.3
-
   tinypool@0.8.4: {}
 
   tinyspy@2.2.1: {}
@@ -17970,10 +17877,9 @@ snapshots:
       debug: 4.4.1
       pathe: 1.1.2
       picocolors: 1.1.1
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     transitivePeerDependencies:
       - "@types/node"
-      - jiti
       - less
       - lightningcss
       - sass
@@ -17982,10 +17888,8 @@ snapshots:
       - sugarss
       - supports-color
       - terser
-      - tsx
-      - yaml
 
-  vite-plugin-dts@3.8.1(@types/node@24.10.1)(rollup@4.52.3)(typescript@5.3.3)(vite@7.3.1(@types/node@24.10.1)):
+  vite-plugin-dts@3.8.1(@types/node@24.10.1)(rollup@4.52.3)(typescript@5.3.3)(vite@5.4.21(@types/node@24.10.1)):
     dependencies:
       "@microsoft/api-extractor": 7.43.0(@types/node@24.10.1)
       "@rollup/pluginutils": 5.1.0(rollup@4.52.3)
@@ -17996,20 +17900,17 @@ snapshots:
       typescript: 5.3.3
       vue-tsc: 1.8.27(typescript@5.3.3)
     optionalDependencies:
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
     transitivePeerDependencies:
       - "@types/node"
       - rollup
       - supports-color
 
-  vite@7.3.1(@types/node@24.10.1):
+  vite@5.4.21(@types/node@24.10.1):
     dependencies:
-      esbuild: 0.27.2
-      fdir: 6.5.0(picomatch@4.0.3)
-      picomatch: 4.0.3
+      esbuild: 0.21.5
       postcss: 8.5.6
       rollup: 4.52.3
-      tinyglobby: 0.2.15
     optionalDependencies:
       "@types/node": 24.10.1
       fsevents: 2.3.3
@@ -18033,14 +17934,13 @@ snapshots:
       strip-literal: 2.1.1
       tinybench: 2.9.0
       tinypool: 0.8.4
-      vite: 7.3.1(@types/node@24.10.1)
+      vite: 5.4.21(@types/node@24.10.1)
       vite-node: 1.6.1(@types/node@24.10.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       "@types/node": 24.10.1
       jsdom: 23.0.1
     transitivePeerDependencies:
-      - jiti
       - less
       - lightningcss
       - sass
@@ -18049,8 +17949,6 @@ snapshots:
       - sugarss
       - supports-color
       - terser
-      - tsx
-      - yaml
 
   vue-template-compiler@2.7.16:
     dependencies:
